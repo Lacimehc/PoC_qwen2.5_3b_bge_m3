@@ -1,0 +1,36 @@
+"L1Code";"L1Name";"L2Code";"L2Name";"L3Code";"L3Name";"L4Code";"L4Name";"TaxonPath";"TaxonSlug";"TaxonSort";"TaxonLifecycle";"Brand";"Manufacturer";"Supplier_SKU_Id";"SKU_Id";"Gtin";"ShortName";"MarketingName";"LongDescription";"Keywords";"CommercialFamily";"Model";"ProductLengthMm";"ProductWidthMm";"ProductHeightMm";"NetWeightKg";"GrossWeightKg";"VolumeM3";"PackLengthMm";"PackWidthMm";"PackHeightMm";"VatRate";"Currency";"ListPriceExVat";"LastPurchasePriceExVat";"DefaultDiscount";"MaxDiscount";"StockUom";"SalesUom";"PurchaseUom";"UvToUgFactor";"UnitsPerPack";"UnitsPerPallet";"HsCode";"CountryOfOrigin";"DangerousGoodsClass";"LifecycleStatus";"CreatedDate";"UpdatedDate";"EndOfLifeDate";"ComplianceStandards";"Certificates";"WarrantyMonths";"ExpectedLifetimeMonths";"InspectionPeriodMonths";"ImageUrl";"DatasheetUrl";"ManualUrl";"Cad3dUrl";"CertificateUrl";"SpareParts";"MaintenanceNotes";"AfterSalesComments";"TechnicalDetails"
+"LEVA";"LEVAGE";"ACCESS";"ACCESSOIRES DE LEVAGE";"ACCESSOI";"ACCESSOIRES ACIER";"CROCHETSAV";"CROCHETS À VERROUILLAGE AUTOMATIQUE";"LEVA/ACCESS/ACCESSOI/CROCHETSAV";"levage-accessoires-de-levage-accessoires-acier-crochets-a-verrouillage-automatique";"";"";"PIAB";"";"CRO04-IS02T-CE";"";"";"Crochet automatique de levage PIAB 2t";"";"Le crochet de sécurité PIAB est un moyen de levage haute sécurité à décrochage automatique, grâce auquel l’opérateur n’intervient pas.
+* Verrouillage et déverrouillage automatique haute sécurité
+* A distance, sans alimentation, ni électrique, ni hydraulique
+* Extrême robustesse et fiabilité
+* Plage de mesure de 2 à 20 tonnes
+* 4 positions : approche, dépose, levage, dégagement
+* Evite les manipulations dangereuses";"";"";"";"";"";"";"3.0";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Charge: 2 t, CMU (Coef 4:1): 2 t, CMU (Coef 5:1): 1,6 t, Dimension A: 310 mm, Dimension B: 280 mm, Dimension C: 60 mm, Dimension D: 340 mm, Dimension E: 80 mm, Dimension F: 20 mm, Dimension G: 42 mm"
+"LEVA";"LEVAGE";"ACCESS";"ACCESSOIRES DE LEVAGE";"ACCESSOI";"ACCESSOIRES ACIER";"CROCHETSAV";"CROCHETS À VERROUILLAGE AUTOMATIQUE";"LEVA/ACCESS/ACCESSOI/CROCHETSAV";"levage-accessoires-de-levage-accessoires-acier-crochets-a-verrouillage-automatique";"";"";"PIAB";"";"CRO04-IS05T-CE";"";"";"Crochet automatique de levage PIAB 5t";"";"Le crochet de sécurité PIAB est un moyen de levage haute sécurité à décrochage automatique, grâce auquel l’opérateur n’intervient pas.
+* Verrouillage et déverrouillage automatique haute sécurité
+* A distance, sans alimentation, ni électrique, ni hydraulique
+* Extrême robustesse et fiabilité
+* Plage de mesure de 2 à 20 tonnes
+* 4 positions : approche, dépose, levage, dégagement
+* Evite les manipulations dangereuses";"";"";"";"";"";"";"6.7";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Charge: 5 t, CMU (Coef 4:1): 5 t, CMU (Coef 5:1): 4,2 t, Dimension A: 360 mm, Dimension B: 325 mm, Dimension C: 50 mm, Dimension D: 430 mm, Dimension E: 90 mm, Dimension F: 32 mm, Dimension G: 67 mm"
+"LEVA";"LEVAGE";"ACCESS";"ACCESSOIRES DE LEVAGE";"ACCESSOI";"ACCESSOIRES ACIER";"CROCHETSAV";"CROCHETS À VERROUILLAGE AUTOMATIQUE";"LEVA/ACCESS/ACCESSOI/CROCHETSAV";"levage-accessoires-de-levage-accessoires-acier-crochets-a-verrouillage-automatique";"";"";"PIAB";"";"CRO04-IS10T-CE";"";"";"Crochet automatique de levage PIAB 10t";"";"Le crochet de sécurité PIAB est un moyen de levage haute sécurité à décrochage automatique, grâce auquel l’opérateur n’intervient pas.
+* Verrouillage et déverrouillage automatique haute sécurité
+* A distance, sans alimentation, ni électrique, ni hydraulique
+* Extrême robustesse et fiabilité
+* Plage de mesure de 2 à 20 tonnes
+* 4 positions : approche, dépose, levage, dégagement
+* Evite les manipulations dangereuses";"";"";"";"";"";"";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Charge: 10 t, CMU (Coef 4:1): 10 t, CMU (Coef 5:1): 8 t, Dimension A: 490 mm, Dimension B: 425 mm, Dimension C: 65 mm, Dimension D: 580 mm, Dimension E: 110 mm, Dimension F: 44 mm, Dimension G: 58 mm"
+"LEVA";"LEVAGE";"ACCESS";"ACCESSOIRES DE LEVAGE";"ACCESSOI";"ACCESSOIRES ACIER";"CROCHETSAV";"CROCHETS À VERROUILLAGE AUTOMATIQUE";"LEVA/ACCESS/ACCESSOI/CROCHETSAV";"levage-accessoires-de-levage-accessoires-acier-crochets-a-verrouillage-automatique";"";"";"PIAB";"";"CRO04-IS15T-CE";"";"";"Crochet automatique de levage PIAB 15t";"";"Le crochet de sécurité PIAB est un moyen de levage haute sécurité à décrochage automatique, grâce auquel l’opérateur n’intervient pas.
+* Verrouillage et déverrouillage automatique haute sécurité
+* A distance, sans alimentation, ni électrique, ni hydraulique
+* Extrême robustesse et fiabilité
+* Plage de mesure de 2 à 20 tonnes
+* 4 positions : approche, dépose, levage, dégagement
+* Evite les manipulations dangereuses";"";"";"";"";"";"";"24";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Charge: 15 t, CMU (Coef 4:1): 15 t, CMU (Coef 5:1): 12 t, Dimension A: 525 mm, Dimension B: 460 mm, Dimension C: 80 mm, Dimension D: 625 mm, Dimension E: 115 mm, Dimension F: 54 mm, Dimension G: 72 mm"
+"LEVA";"LEVAGE";"ACCESS";"ACCESSOIRES DE LEVAGE";"ACCESSOI";"ACCESSOIRES ACIER";"CROCHETSAV";"CROCHETS À VERROUILLAGE AUTOMATIQUE";"LEVA/ACCESS/ACCESSOI/CROCHETSAV";"levage-accessoires-de-levage-accessoires-acier-crochets-a-verrouillage-automatique";"";"";"PIAB";"";"CRO04-IS20T-CE";"";"";"Crochet automatique de levage PIAB 20t";"";"Le crochet de sécurité PIAB est un moyen de levage haute sécurité à décrochage automatique, grâce auquel l’opérateur n’intervient pas.
+* Verrouillage et déverrouillage automatique haute sécurité
+* A distance, sans alimentation, ni électrique, ni hydraulique
+* Extrême robustesse et fiabilité
+* Plage de mesure de 2 à 20 tonnes
+* 4 positions : approche, dépose, levage, dégagement
+* Evite les manipulations dangereuses";"";"";"";"";"";"";"37";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Charge: 20 t, CMU (Coef 4:1): 20 t, CMU (Coef 5:1): 16 t, Dimension A: 580 mm, Dimension B: 500 mm, Dimension C: 80 mm, Dimension D: 700 mm, Dimension E: 130 mm, Dimension F: 65 mm, Dimension G: 83 mm"

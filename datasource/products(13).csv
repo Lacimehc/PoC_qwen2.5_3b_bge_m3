@@ -1,0 +1,1271 @@
+"L1Code";"L1Name";"L2Code";"L2Name";"L3Code";"L3Name";"L4Code";"L4Name";"TaxonPath";"TaxonSlug";"TaxonSort";"TaxonLifecycle";"Brand";"Manufacturer";"Supplier_SKU_Id";"SKU_Id";"Gtin";"ShortName";"MarketingName";"LongDescription";"Keywords";"CommercialFamily";"Model";"ProductLengthMm";"ProductWidthMm";"ProductHeightMm";"NetWeightKg";"GrossWeightKg";"VolumeM3";"PackLengthMm";"PackWidthMm";"PackHeightMm";"VatRate";"Currency";"ListPriceExVat";"LastPurchasePriceExVat";"DefaultDiscount";"MaxDiscount";"StockUom";"SalesUom";"PurchaseUom";"UvToUgFactor";"UnitsPerPack";"UnitsPerPallet";"HsCode";"CountryOfOrigin";"DangerousGoodsClass";"LifecycleStatus";"CreatedDate";"UpdatedDate";"EndOfLifeDate";"ComplianceStandards";"Certificates";"WarrantyMonths";"ExpectedLifetimeMonths";"InspectionPeriodMonths";"ImageUrl";"DatasheetUrl";"ManualUrl";"Cad3dUrl";"CertificateUrl";"SpareParts";"MaintenanceNotes";"AfterSalesComments";"TechnicalDetails"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"STEPBLOCS";"STEP BLOCS";"STAB/MATER2/BLOCSDEC/STEPBLOCS";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-step-blocs";"";"";"";"";"GNS NAK";"";"";"GNS NAK Stepblock metal profile";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions [mm]: 110x142x50"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSDE";"PATINS D'ÉCHAFAUDAGE";"PATINSDECH";"PATINS D'ÉCHAFAUDAGE (STANDARDS & INCLINÉS)";"STAB/MATER2/PATINSDE/PATINSDECH";"stabilisation-securite-materiel-de-calage-stabilisation-patins-d-echafaudage-patins-d-echafaudage-standards-inclines";"";"";"";"";"GR 1";"";"";"GR 1 Scaff pad square";"";"Water-repellent and light pad.
+* No rotting unlike wooden pads
+* High grip base for secure positioning
+* Includes products that improve both the stability and the visibility of scaffolds
+* Suitable for round/square bases of max 155mm
+* Red reflector for visibility at night";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions [mm]: 220x188x17"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSDE";"PATINS D'ÉCHAFAUDAGE";"PATINSDECH";"PATINS D'ÉCHAFAUDAGE (STANDARDS & INCLINÉS)";"STAB/MATER2/PATINSDE/PATINSDECH";"stabilisation-securite-materiel-de-calage-stabilisation-patins-d-echafaudage-patins-d-echafaudage-standards-inclines";"";"";"";"";"GR 2";"";"";"GR 2 Scaff pad square inclined 5° for uneven grounds";"";"Water-repellent and light pad.
+* No rotting unlike wooden pads
+* High grip base for secure positioning
+* Includes products that improve both the stability and the visibility of scaffolds
+* Suitable for round/square bases of max 155mm
+* Red reflector for visibility at night
+* 5° incline";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions [mm]: 245x188x17/29"
+"STAB";"STABILISATION & SÉCURITÉ";"MATERI";"MATÉRIEL DE VOIRIE";"SIGNALIS";"SIGNALISATION DE CHANTIER";"PROTECTION";"PROTECTIONS D'ÉCHAFAUDAGE (VISIBILITÉ)";"STAB/MATERI/SIGNALIS/PROTECTION";"stabilisation-securite-materiel-de-voirie-signalisation-de-chantier-protections-d-echafaudage-visibilite";"";"";"";"";"GR 4";"";"";"GR 4 Protection cover for scaff joint";"";"Red reflector for visibility at night.
+* Water-repellent and light pad
+* No rotting unlike wooden pads";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions [mm]: ø 48/260x170x170"
+"STAB";"STABILISATION & SÉCURITÉ";"MATERI";"MATÉRIEL DE VOIRIE";"SIGNALIS";"SIGNALISATION DE CHANTIER";"PROTECTION";"PROTECTIONS D'ÉCHAFAUDAGE (VISIBILITÉ)";"STAB/MATERI/SIGNALIS/PROTECTION";"stabilisation-securite-materiel-de-voirie-signalisation-de-chantier-protections-d-echafaudage-visibilite";"";"";"";"";"GR 5";"";"";"GR 5 Protection cover for double scaff joint";"";"Red reflector for visibility at night.
+* Water-repellent and light pad
+* No rotting unlike wooden pads";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions [mm]: ø 48/260x170x170"
+"STAB";"STABILISATION & SÉCURITÉ";"MATERI";"MATÉRIEL DE VOIRIE";"SIGNALIS";"SIGNALISATION DE CHANTIER";"PROTECTION";"PROTECTIONS D'ÉCHAFAUDAGE (VISIBILITÉ)";"STAB/MATERI/SIGNALIS/PROTECTION";"stabilisation-securite-materiel-de-voirie-signalisation-de-chantier-protections-d-echafaudage-visibilite";"";"";"";"";"GR 6";"";"";"GR 6 Protection tube with warning cover";"";"Red reflector for visibility at night.
+* Water-repellent and light pad
+* No rotting unlike wooden pads";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions [mm]: ø 48/200x55"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGM 210";"";"";"SGM Storage box for GM mats";"";"SGM Storage box for GM mats.
+* Capacity: 45 mats of 10mm thickness, 30 mats of 15mm thickness
+* Storage height : 2 layers —1230mm, 3 layers —1831mm
+* Optional connector drawer";"";"";"";"2120";"1120";"";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 2120x1120 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGM 310";"";"";"SGM Storage box for GM mats";"";"SGM Storage box for GM mats.
+* Capacity: 45 mats of 10mm thickness, 30 mats of 15mm thickness
+* Storage height : 2 layers —1230mm, 3 layers —1831mm
+* Optional connector drawer";"";"";"";"3120";"1120";"";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 3120x1120 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGME 110";"";"";"SGM Storage box for GM mats";"";"SGM Storage box for GM mats.
+* Capacity: 45 mats of 10mm thickness, 30 mats of 15mm thickness
+* Storage height : 2 layers —1230mm, 3 layers —1831mm
+* Optional connector drawer";"";"";"";"1635";"1132";"";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 1635x1132 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGP 400";"";"";"SGP Box for outrigger pads";"";"SGP Box for outrigger pads.
+* Easy to assemble and store
+* Zinc electro-galvanized
+* Convenient to clean
+* Light
+* Equipped with a safety lock
+* Fastening through holes";"";"";"";"400";"400";"130";"7.0";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 400x400x130 mm, Capacity: 4 pcs. 400x400x30mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGP 500";"";"";"SGP Box for outrigger pads";"";"SGP Box for outrigger pads.
+* Easy to assemble and store
+* Zinc electro-galvanized
+* Convenient to clean
+* Light
+* Equipped with a safety lock
+* Fastening through holes";"";"";"";"500";"500";"130";"10.0";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 500x500x130 mm, Capacity: 2 pcs.500x500x40/50/60mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGP 600";"";"";"SGP Box for outrigger pads";"";"SGP Box for outrigger pads.
+* Easy to assemble and store
+* Zinc electro-galvanized
+* Convenient to clean
+* Light
+* Equipped with a safety lock
+* Fastening through holes";"";"";"";"600";"600";"130";"12.0";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 600x600x130 mm, Capacity: 2 pcs. 600x600x40/50/60mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSAVEC";"PATINS AVEC FACE CAOUTCHOUC";"STAB/MATER2/PATINSST/PATINSAVEC";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-avec-face-caoutchouc";"";"";"";"";"GPM 10-40";"";"";"GPM Square pad with rubber surface";"";"GPM Square pad with rubber surface.
+* Load capacity range 10-15 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"400";"400";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSAVEC";"PATINS AVEC FACE CAOUTCHOUC";"STAB/MATER2/PATINSST/PATINSAVEC";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-avec-face-caoutchouc";"";"";"";"";"GPM 15-50";"";"";"GPM Square pad with rubber surface";"";"GPM Square pad with rubber surface.
+* Load capacity range 10-15 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"500";"500";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSCOND";"PATINS CONDUCTIFS";"STAB/MATER2/PATINSST/PATINSCOND";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-conductifs";"";"";"";"";"GPE 15-40";"";"";"GPE Electrically conductive square pad";"";"GPE Electrically conductive square pad.
+* Load capacity range 10-15 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"500";"500";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSINCL";"PATINS INCLINÉS";"STAB/MATER2/PATINSST/PATINSINCL";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-inclines";"";"";"";"";"GPK 10-80";"";"";"GPK Inclined square pad";"";"GPK Inclined square pad.
+* Load capacity range 10-15 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"400";"400";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSINCL";"PATINS INCLINÉS";"STAB/MATER2/PATINSST/PATINSINCL";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-inclines";"";"";"";"";"GPK 15-80";"";"";"GPK Inclined square pad";"";"GPK Inclined square pad.
+* Load capacity range 10-15 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"500";"500";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GO 30-60";"";"";"GO Outrigger round pad";"";"GO Outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"800";"800";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 30 t, Diameter: 800 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GO 35-50";"";"";"GO Outrigger round pad";"";"GO Outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"1000";"1000";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 35 t, Diameter: 1000 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GO 35-60";"";"";"GO Outrigger round pad";"";"GO Outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"900";"900";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 35 t, Diameter: 900 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GO 40-60";"";"";"GO Outrigger round pad";"";"GO Outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"1000";"1000";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 40 t, Diameter: 1000 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GO 50-60";"";"";"GO Outrigger round pad";"";"GO Outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"1200";"1200";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 50 t, Diameter: 1200 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GO 50-80";"";"";"GO Outrigger round pad";"";"GO Outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"1000";"1000";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 50 t, Diameter: 1000 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GO 70-80";"";"";"GO Outrigger round pad";"";"GO Outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"1200";"1200";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 70 t, Diameter: 1200 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GOA 30-60";"";"";"GOA Anti-slip finished outrigger round pad";"";"GOA Anti-slip finished outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Possible anti-slip finishing on one or both sides";"";"";"";"800";"800";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 30 t, Diameter: 800 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GOA 35-50";"";"";"GOA Anti-slip finished outrigger round pad";"";"GOA Anti-slip finished outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Possible anti-slip finishing on one or both sides";"";"";"";"1000";"1000";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 35 t, Diameter: 1000 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GOA 35-60";"";"";"GOA Anti-slip finished outrigger round pad";"";"GOA Anti-slip finished outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Possible anti-slip finishing on one or both sides";"";"";"";"900";"900";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 35 t, Diameter: 900 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GOA 40-60";"";"";"GOA Anti-slip finished outrigger round pad";"";"GOA Anti-slip finished outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Possible anti-slip finishing on one or both sides";"";"";"";"1000";"1000";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 40 t, Diameter: 1000 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GOA 50-60";"";"";"GOA Anti-slip finished outrigger round pad";"";"GOA Anti-slip finished outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Possible anti-slip finishing on one or both sides";"";"";"";"1200";"1200";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 50 t, Diameter: 1200 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GOA 50-80";"";"";"GOA Anti-slip finished outrigger round pad";"";"GOA Anti-slip finished outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Possible anti-slip finishing on one or both sides";"";"";"";"1000";"1000";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 50 t, Diameter: 1000 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GOA 70-80";"";"";"GOA Anti-slip finished outrigger round pad";"";"GOA Anti-slip finished outrigger round pad.
+* Load capacity range 30-70 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Possible anti-slip finishing on one or both sides";"";"";"";"1200";"1200";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 70 t, Diameter: 1200 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSCHAU";"PATINS ""CHAUSSURE";"STAB/MATER2/PATINSST/PATINSCHAU";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-chaussure";"";"";"";"";"GW 10-80";"";"";"GW Outrigger round shoe pad";"";"Outrigger pad to be fixed on the outrigger foot.
+* Load capacity range 10-20 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"400";"400";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t, Diameter: 400 mm, D: 400 mm, d1: 260 mm, b: 205 mm, d2: 120 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSCHAU";"PATINS ""CHAUSSURE";"STAB/MATER2/PATINSST/PATINSCHAU";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-chaussure";"";"";"";"";"GW 10-80-X";"";"";"GW Outrigger round shoe pad";"";"Outrigger pad to be fixed on the outrigger foot.
+* Load capacity range 10-20 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"400";"400";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t, Diameter: 400 mm, D: 400 mm, d1: 260 mm, b: 232 mm, d2: 120 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSCHAU";"PATINS ""CHAUSSURE";"STAB/MATER2/PATINSST/PATINSCHAU";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-chaussure";"";"";"";"";"GW 10-80-XL";"";"";"GW Outrigger round shoe pad";"";"Outrigger pad to be fixed on the outrigger foot.
+* Load capacity range 10-20 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"400";"400";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t, Diameter: 400 mm, D: 400 mm, d1: 260 mm, b: 232 mm, d2: 162 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSCHAU";"PATINS ""CHAUSSURE";"STAB/MATER2/PATINSST/PATINSCHAU";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-chaussure";"";"";"";"";"GW 15-80";"";"";"GW Outrigger round shoe pad";"";"Outrigger pad to be fixed on the outrigger foot.
+* Load capacity range 10-20 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"500";"500";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t, Diameter: 500 mm, D: 500 mm, d1: 360 mm, b: 256 mm, d2: 140 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSCHAU";"PATINS ""CHAUSSURE";"STAB/MATER2/PATINSST/PATINSCHAU";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-chaussure";"";"";"";"";"GW 20-80";"";"";"GW Outrigger round shoe pad";"";"Outrigger pad to be fixed on the outrigger foot.
+* Load capacity range 10-20 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"600";"600";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 20 t, Diameter: 600 mm, D: 600 mm, d1: 460 mm, b: 270 mm, d2: 160 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSCHAU";"PATINS ""CHAUSSURE";"STAB/MATER2/PATINSST/PATINSCHAU";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-chaussure";"";"";"";"";"GWP 10-80";"";"";"GWP Outrigger rectangular shoe pad with protection";"";"Outrigger pad to be fixed on the outrigger foot.
+* Load capacity 10 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light";"";"";"";"400";"";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GPP 50";"";"";"GPP Anti-slip finished outrigger square stack pad";"";"Several rectangular pads used as outrigger foot support.
+* Load capacity 10 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Standard anti-slip finishing on both sides";"";"";"";"500";"250";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 500x250x50 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GPP 50";"";"";"GPP Anti-slip finished outrigger square stack pad";"";"Several rectangular pads used as outrigger foot support.
+* Load capacity 10 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Standard anti-slip finishing on both sides";"";"";"";"1000";"250";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 1000x250x50 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GPP 80";"";"";"GPP Anti-slip finished outrigger square stack pad";"";"Several rectangular pads used as outrigger foot support.
+* Load capacity 10 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Standard anti-slip finishing on both sides";"";"";"";"500";"250";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 500x250x80 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GPP 80";"";"";"GPP Anti-slip finished outrigger square stack pad";"";"Several rectangular pads used as outrigger foot support.
+* Load capacity 10 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Standard anti-slip finishing on both sides";"";"";"";"1000";"250";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 1000x250x80 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GPP 80";"";"";"GPP Anti-slip finished outrigger square stack pad";"";"Several rectangular pads used as outrigger foot support.
+* Load capacity 10 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Standard anti-slip finishing on both sides";"";"";"";"1200";"330";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 1200x330x80 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GPP 100";"";"";"GPP Anti-slip finished outrigger square stack pad";"";"Several rectangular pads used as outrigger foot support.
+* Load capacity 10 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Standard anti-slip finishing on both sides";"";"";"";"500";"250";"100";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 500x250x100 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GPP 100";"";"";"GPP Anti-slip finished outrigger square stack pad";"";"Several rectangular pads used as outrigger foot support.
+* Load capacity 10 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* Water-repellent
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* The microstructure of pad surface increases support stability.
+* Standard anti-slip finishing on both sides";"";"";"";"1000";"250";"100";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 1000x250x100 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATERI";"MATÉRIEL DE VOIRIE";"PASSEREL";"PASSERELLES DE CHANTIER";"PASSERELLE";"PASSERELLES DE CHANTIER PIÉTONS";"STAB/MATERI/PASSEREL/PASSERELLE";"stabilisation-securite-materiel-de-voirie-passerelles-de-chantier-passerelles-de-chantier-pietons";"";"";"";"";"GU 1-110";"";"";"GU Bridge mat";"";"Light - reinforced bottom plate made of ultra-hard recycled plastic.
+* Effortless handling - only 1 person needed
+* Durable plastic material - resistant to degradation caused by weather conditions: does not rust, rot, etc.
+* Handrails - provide safety for pedestrians and wheelchair users, removable for transport
+* Connectable - can be connected to other Bridge Mats to cover longer trenches
+* Anti-slip surface - to increase safety while crossing
+* Safety tape - increases visibility
+* Drill holes - to secure to the ground for an increased stability and to avoid
+* DIN4420-1 standards approved";"";"";"";"1700";"1000";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 1 t, Length: 1700 mm, Width: 1000 mm, Thickness: 80 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATERI";"MATÉRIEL DE VOIRIE";"PASSEREL";"PASSERELLES DE CHANTIER";"GARDECORPS";"GARDE-CORPS POUR PASSERELLES";"STAB/MATERI/PASSEREL/GARDECORPS";"stabilisation-securite-materiel-de-voirie-passerelles-de-chantier-garde-corps-pour-passerelles";"";"";"";"";"GUP 1-110";"";"";"GUP Handrails for bridge mat GU";"";"";"";"";"";"1155";"";"1100";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Length: 1155 mm, Hight: 1100 mm, Thickness: 25 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GX 448";"";"";"GX Stability block";"";"For stabilizing machines, vehicles, tools and loads.
+* Load capacity up to 100T on a hard surface
+* Equipped with carrying handles
+* Notched bearing surfaces
+* Durable — made of material resistant to harsh weather conditions
+* Easy to carry — 1 person required
+* Light — reinforced plate made of ultra-hard material
+* Adapted for stacking
+* Mainly used to support static loads (e.g. heavy machinery), our stability blocks are designed so they can securely be piled on top of each other and create a multiple layered platform.
+* Three sides of the blocks have strengthening ribs and one side has a smooth and flat surface. The strengthening ribs and the notches keep the structures strong and stable
+* It is recommended to use 600x600x40 pads on the top and bottom of the GX 448 stacks.
+* If the ground is not level, wedges should be used additionally
+* 3 blocks GX 448 as the ground base, 2 blocks GX 448 on top Max load: 9t
+* 3 blocks GX 448 as the ground base, 3 blocks GX 448 on top Max load: 21t
+* 8 blocks GX 1174 as the ground base, 6 blocks GX 1174 on top Max load: 75t
+* 8 blocks GX 1174 as the ground base, 8 blocks GX 1174 on top Max load: 100t";"";"";"";"448";"140";"140";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 448x140x140 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"BLOCSDESTA";"BLOCS DE STABILISATION (CRIBBING)";"STAB/MATER2/BLOCSDEC/BLOCSDESTA";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-blocs-de-stabilisation-cribbing";"";"";"";"";"GX 1174";"";"";"GX Stability block";"";"For stabilizing machines, vehicles, tools and loads.
+* Load capacity up to 100T on a hard surface
+* Equipped with carrying handles
+* Notched bearing surfaces
+* Durable — made of material resistant to harsh weather conditions
+* Easy to carry — 1 person required
+* Light — reinforced plate made of ultra-hard material
+* Adapted for stacking
+* Mainly used to support static loads (e.g. heavy machinery), our stability blocks are designed so they can securely be piled on top of each other and create a multiple layered platform.
+* Three sides of the blocks have strengthening ribs and one side has a smooth and flat surface. The strengthening ribs and the notches keep the structures strong and stable
+* It is recommended to use 600x600x40 pads on the top and bottom of the GX 448 stacks.
+* If the ground is not level, wedges should be used additionally
+* 3 blocks GX 448 as the ground base, 2 blocks GX 448 on top Max load: 9t
+* 3 blocks GX 448 as the ground base, 3 blocks GX 448 on top Max load: 21t
+* 8 blocks GX 1174 as the ground base, 6 blocks GX 1174 on top Max load: 75t
+* 8 blocks GX 1174 as the ground base, 8 blocks GX 1174 on top Max load: 100t";"";"";"";"1174";"140";"140";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 1174x140x140 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"BLOCSDEC";"BLOCS DE CALAGE";"STEPBLOCS";"STEP BLOCS";"STAB/MATER2/BLOCSDEC/STEPBLOCS";"stabilisation-securite-materiel-de-calage-stabilisation-blocs-de-calage-step-blocs";"";"";"";"";"GNS 550";"";"";"GNS Stepblock";"";"To crib, block or stabilize forklifts, scissor lifts, equipment, products etc.
+* When equipping the metal protection frame on one of the ‘steps’, you are able to raise the maximum load capacity to 25t
+* With carrying handles
+* Stairway-design allows to support machines (for example the forks of a forklift) on different heights
+* Easy to carry and handle";"";"";"";"550";"120";"285";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 550x120x285 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"ACCESSOIRE";"ACCESSOIRES POUR BLOCS DE CALAGE";"STAB/MATER2/ACCESSOI/ACCESSOIRE";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-accessoires-pour-blocs-de-calage";"";"";"";"";"GNS NAK";"";"";"Metal protection frame for GNS Stepblock";"";"To crib, block or stabilize forklifts, scissor lifts, equipment, products etc.
+* When equipping the metal protection frame on one of the ‘steps’, you are able to raise the maximum load capacity to 25t
+* With carrying handles
+* Stairway-design allows to support machines (for example the forks of a forklift) on different heights
+* Easy to carry and handle";"";"";"";"110";"142";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Dimensions: 110x142x50 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 10-205";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"2000";"500";"10";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 10-210";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"2000";"1000";"10";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 10-305";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"3000";"500";"10";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 10-310";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"3000";"1000";"10";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 45-205";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"2000";"500";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 45 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 45-210";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"2000";"1000";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 45 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 45-305";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"3000";"500";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 45 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 45-310";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"3000";"1000";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 45 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 60-210";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"2000";"1000";"20";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 60 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GM 60-310";"";"";"GM Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 5-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"3000";"1000";"20";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 60 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GL 10/12";"";"";"GL Metal connector for mats";"";"GL Metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM10, GMA10, GME10"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GL 15";"";"";"GL Metal connector for mats";"";"GL Metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM45, GA30, GMA45"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GL 20";"";"";"GL Metal connector for mats";"";"GL Metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM60, GMA60"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGM 210";"";"";"SGM Storage box for GM mats";"";"STORAGE BOX FOR MATS.
+* Made in CERTIFIED EU QUALITY
+* Capacity: 45 mats of 10mm thickness
+* 30 mats of 15mm thickness
+* Storage height : 2 layers —1230mm
+* 3 layers —1831mm
+* Optional connector drawer";"";"";"";"2120";"1120";"";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";""
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGM 310";"";"";"SGM Storage box for GM mats";"";"STORAGE BOX FOR MATS.
+* Made in CERTIFIED EU QUALITY
+* Capacity: 45 mats of 10mm thickness
+* 30 mats of 15mm thickness
+* Storage height : 2 layers —1230mm
+* 3 layers —1831mm
+* Optional connector drawer";"";"";"";"3120";"1120";"";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";""
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"";"";"";"";"SGME 110";"";"";"SGM Storage box for GM mats";"";"STORAGE BOX FOR MATS.
+* Made in CERTIFIED EU QUALITY
+* Capacity: 45 mats of 10mm thickness
+* 30 mats of 15mm thickness
+* Storage height : 2 layers —1230mm
+* 3 layers —1831mm
+* Optional connector drawer";"";"";"";"1635";"1132";"";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";""
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GME 10-110";"";"";"GME Excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"1500";"1000";"12";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GA 30-210";"";"";"GA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 30t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finished surface.
+* The checkered surface structure of the mat provides increased grip in severe conditions in muddy, rainy or snowing.";"";"";"";"2000";"1000";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 30 t, Thickness: 13/20 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GA 30-310";"";"";"GA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 30t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finished surface.
+* The checkered surface structure of the mat provides increased grip in severe conditions in muddy, rainy or snowing.";"";"";"";"3000";"1000";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 30 t, Thickness: 13/20 mm"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 10-205";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"2000";"500";"10";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 10-210";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"2000";"1000";"10";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 10-305";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"3000";"500";"10";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 10-310";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"3000";"1000";"10";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 45-205";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"2000";"500";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 45 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 45-210";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"2000";"1000";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 45 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 45-305";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"3000";"500";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 45 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 45-310";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"3000";"1000";"15";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 45 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 60-210";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"2000";"1000";"20";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 60 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GMA 60-310";"";"";"GMA Anti-slip excavator mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 10-60 t on a hard surface
+* Suitable for small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Anti-slip finishing
+* The microstructure of mat surface guarantees enhanced wheel traction, increasing traffic safety and efficiency.";"";"";"";"3000";"1000";"20";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 60 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PLAQUESD";"PLAQUES DE ROULAGE";"PLAQUESDE2";"PLAQUES DE ROULAGE PEHD";"STAB/PROTEC/PLAQUESD/PLAQUESDE2";"stabilisation-securite-protection-des-sols-plaques-de-roulage-plaques-de-roulage-pehd";"";"";"";"";"GN 100-320";"";"";"GN High strength mat";"";"TEMPORARY ACCESS MATS.
+* Load capacity 100 t on a hard surface
+* Suitable for heavy and small machines and pedestrian traffic
+* Work with both rubber and flat steel tracks
+* Do not soak up water, do not rust
+* Durable — tested at 20N/mm2
+* Elastic
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* Right side - large notches for moving heavy machines
+* Left side - small notches for smaller machines and pedestrian traffic";"";"";"";"3000";"2000";"30";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad1: 100 t"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GLS 1-10/12";"";"";"GLS Screwable metal connector for mats";"";"GLS Screwable metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM10, GMA10, GME10"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GLS 1-15";"";"";"GLS Screwable metal connector for mats";"";"GLS Screwable metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM45, GA30, GMA45"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GLS 1-20";"";"";"GLS Screwable metal connector for mats";"";"GLS Screwable metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM60, GMA60"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GLS 2-10/12";"";"";"GLS Screwable metal connector for mats";"";"GLS Screwable metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM10, GMA10, GME10"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GLS 2-15";"";"";"GLS Screwable metal connector for mats";"";"GLS Screwable metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM45, GA30, GMA45"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"CONNECTEUR";"CONNECTEURS POUR PLAQUES DE ROULAGE";"STAB/PROTEC/PROTECTI/CONNECTEUR";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-connecteurs-pour-plaques-de-roulage";"";"";"";"";"GLS 2-20";"";"";"GLS Screwable metal connector for mats";"";"GLS Screwable metal connector for mats.";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Designed to: GM60, GMA60"
+"STAB";"STABILISATION & SÉCURITÉ";"PROTEC";"PROTECTION DES SOLS";"PROTECTI";"PROTECTION POUR CONTENEURS À ROULEAUX";"GEOTEXTILE";"GÉOTEXTILES";"STAB/PROTEC/PROTECTI/GEOTEXTILE";"stabilisation-securite-protection-des-sols-protection-pour-conteneurs-a-rouleaux-geotextiles";"";"";"";"";"GG 10015";"";"";"GG Geotextile";"";"GG Geotextile.";"";"";"";"100000";"1500";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";""
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 04-30";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"300";"300";"30";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 4 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 08-30";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"400";"400";"30";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 8 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 10-40";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"400";"400";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 10-40-P";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"600";"300";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 12-50";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"400";"400";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 12 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 12-50-P";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"600";"300";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 12 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 15-40";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"500";"500";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 15-60";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"400";"400";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 15-50";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"500";"500";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 20-40";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"600";"600";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 20 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 20-60";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"500";"500";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 20 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 23-50";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"600";"600";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 23 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 25-40";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"800";"800";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 25 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 25-60";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"600";"600";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 25 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 30-50";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"800";"800";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 30 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 35-60";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"800";"800";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 35 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 40-50";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"1000";"1000";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 40 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 50-60";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"1000";"1000";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 50 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 70-80";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"1000";"1000";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 70 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 80-60";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"1200";"1200";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 80 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"";"";"";"";"GP 90-80";"";"";"GP Square outrigger pad";"";"OUTRIGGER PADS.
+* Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps ...
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"1200";"1200";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 90 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"20";"Active";"";"";"SGP 400";"";"";"SGP Box for outrigger pads";"";"BOX FOR OUTRIGGER PADS. Easy to assemble and store
+* Zinc electro-galvanized
+* Convenient to clean
+* Light
+* Equipped with a safety lock
+* Made in CERTIFIED EU QUALITY
+* Fastening through holes";"";"";"";"400";"400";"130";"7.0";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Capacity: 4 pcs. 400x400x30mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"20";"Active";"";"";"SGP 500";"";"";"SGP Box for outrigger pads";"";"BOX FOR OUTRIGGER PADS. Easy to assemble and store
+* Zinc electro-galvanized
+* Convenient to clean
+* Light
+* Equipped with a safety lock
+* Made in CERTIFIED EU QUALITY
+* Fastening through holes";"";"";"";"500";"500";"130";"10.0";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Capacity: 2 pcs.500x500x40/50/60mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"ACCESSOI";"ACCESSOIRES DE CALAGE";"BOXDESTOCK";"BOX DE STOCKAGE POUR PATINS/CALES";"STAB/MATER2/ACCESSOI/BOXDESTOCK";"stabilisation-securite-materiel-de-calage-stabilisation-accessoires-de-calage-box-de-stockage-pour-patins-cales";"20";"Active";"";"";"SGP 600";"";"";"SGP Box for outrigger pads";"";"BOX FOR OUTRIGGER PADS. Easy to assemble and store
+* Zinc electro-galvanized
+* Convenient to clean
+* Light
+* Equipped with a safety lock
+* Made in CERTIFIED EU QUALITY
+* Fastening through holes";"";"";"";"600";"600";"130";"12.0";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Capacity: 2 pcs. 600x600x40/50/60mm"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 04-30";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"300";"300";"30";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 4 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 08-30";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"400";"400";"30";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 8 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 10-40";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"400";"400";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 10-40-P";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"600";"300";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 12-50";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"400";"400";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 12 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 12-50-P";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"600";"300";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 12 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 15-40";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"500";"500";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 15-60";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"400";"400";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 15-50";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"500";"500";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 20-40";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"600";"600";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 20 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 20-60";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"500";"500";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 20 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 23-50";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"600";"600";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 23 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 25-40";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"800";"800";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 25 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 25-60";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"600";"600";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 25 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 30-50";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"800";"800";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 30 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 35-60";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"800";"800";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 35 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 40-50";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"1000";"1000";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 40 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 50-60";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"1000";"1000";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 50 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 70-80";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"1000";"1000";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 70 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 80-60";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"1200";"1200";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 80 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPA 90-80";"";"";"GPA Anti-slip finished outrigger square pad";"";"OUTRIGGER PADS. Load capacity range 4-90 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Anti-slip finishing on one or both sides
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY
+* The microstructure of pad surface increases support stability.";"";"";"";"1200";"1200";"80";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 90 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 04-30";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"300";"300";"30";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 4 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 08-30";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"400";"400";"30";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 8 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 10-40";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"400";"400";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 10 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 12-50";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"400";"400";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 12 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 15-40";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"500";"500";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 15-60";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"400";"400";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 15-50";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"500";"500";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 15 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 20-40";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"600";"600";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 20 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 20-60";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"500";"500";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 20 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 23-50";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"600";"600";"50";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 23 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 25-40";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"800";"800";"40";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 25 t"
+"STAB";"STABILISATION & SÉCURITÉ";"MATER2";"MATÉRIEL DE CALAGE & STABILISATION";"PATINSST";"PATINS STABILISATEURS";"PATINSMONO";"PATINS MONOBLOCS POLYÉTHYLÈNE";"STAB/MATER2/PATINSST/PATINSMONO";"stabilisation-securite-materiel-de-calage-stabilisation-patins-stabilisateurs-patins-monoblocs-polyethylene";"10";"Active";"";"";"GPG 25-60";"";"";"GPG Outrigger square pad with recess for foot placement";"";"OUTRIGGER PADS. Load capacity range 4-25 t
+* Intended for mobile cranes, chassis mounted cranes trucks, lifting platforms, concrete pumps …
+* Prevents the outrigger foot of sliding of the pad and maintain it’s best position
+* High durability— tested at 20N/mm2
+* No rusting, no rotting, water-repellent
+* Flexible
+* Easy to handle
+* Light
+* Made in CERTIFIED EU QUALITY";"";"";"";"600";"600";"60";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"Active";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"";"MaxLoad: 25 t"
